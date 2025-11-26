@@ -88,7 +88,7 @@ export const portfolioData = {
     projectManagement: ['JIRA', 'Trello', 'Agile/Scrum', 'SDLC', 'ITIL Foundations'],
     analytics: ['Tableau', 'Power BI', 'SAS'],
     libraries: ['Pandas', 'NumPy', 'Matplotlib', 'TensorFlow'],
-    databases: ['MySQL', 'PostgreSQL', 'Oracle', 'MongoDB', 'HiveSQL'],
-    bigData: ['Hadoop', 'Spark', 'Kafka', 'Flume'],
+    databases: ['MySQL', 'PostgreSQL', 'Microsoft SQL Server', 'Oracle Database', 'MongoDB'],
+    bigData: ['Hadoop', 'Spark', 'Kafka', 'Flume', 'HiveSQL'],
   },
 };
